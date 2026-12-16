@@ -4,6 +4,8 @@
 
 不用上传、不联网，全程在自己电脑上处理。
 
+> 仓库地址：<https://github.com/393931936DWJ/heic-doc-auto>（MIT 开源，可自由取用/改动）
+
 ---
 
 ## 它帮你做的 8 件事
@@ -76,7 +78,7 @@ python heic_doc_auto.py D:\照片 --trim-mode white        # 连纸张白边一�
 ## 关于方向判断（重要）
 
 - **有文字的资料图**：调用 `tesseract` 的版面分析（OSD），四个方向都能准确转正。
-- **没有装 tesseract**：退回“版式分析”，判断横排/竖排，再用“标题在上、字号最大”的特征校正倒立。资料、单据、公文这类有标题的版面基本能转对。
+- **没有装 tesseract**：退回"版式分析"，判断横排/竖排，再用"标题在上、字号最大"的特征校正倒立。资料、单据、公文这类有标题的版面基本能转对。
 - 想要 100% 准确，装一下 tesseract 即可（可选，不是必需）：
   - Windows：<https://github.com/UB-Mannheim/tesseract/wiki> 下载安装包，装完把安装目录加进 PATH
   - 需要 `osd.traineddata`（默认安装自带）
