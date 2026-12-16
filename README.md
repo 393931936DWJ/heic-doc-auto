@@ -76,7 +76,7 @@ python heic_doc_auto.py D:\照片 --trim-mode white        # 连纸张白边一�
 ## 关于方向判断（重要）
 
 - **有文字的资料图**：调用 `tesseract` 的版面分析（OSD），四个方向都能准确转正。
-- **没有装 tesseract**：退回“版式分析”，只能分横排/竖排，分不出 0° 和 180°。纯图形、纯表格线较多的图可能转错。
+- **没有装 tesseract**：退回“版式分析”，判断横排/竖排，再用“标题在上、字号最大”的特征校正倒立。资料、单据、公文这类有标题的版面基本能转对。
 - 想要 100% 准确，装一下 tesseract 即可（可选，不是必需）：
   - Windows：<https://github.com/UB-Mannheim/tesseract/wiki> 下载安装包，装完把安装目录加进 PATH
   - 需要 `osd.traineddata`（默认安装自带）
